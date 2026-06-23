@@ -1,0 +1,53 @@
+{
+	"gemini": true,
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1781977033302
+	},
+	"usage": true,
+	"analytics-uuid": "6e540fed-1db9-4f63-84ae-869eee501a64",
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "111101766751715290595",
+		"email": "mvillen647@gmail.com",
+		"email_verified": true,
+		"at_hash": "pEY4yIrkVAgtFjKAL0OKjw",
+		"iat": 1781977124,
+		"exp": 1781980724
+	},
+	"tokens": {
+		"expires_at": 1781980723091,
+		"access_token": "ya29.a0AT3oNZ_FgdT6K8ssUycW0LS_T3shIvOjVUwmv-FOEwRq7QzYlohcvTRGF6WkCb00oIRBzPI731LbUF3NvWiyYOiASDhUG66PP5pPn3tSk11iL7QIiBNjqlOezzPEUfuasQlRUi3sIk3Gzak0iKSaLHcEfmtlP7Sj5X87iABi5lXeRvk2NggO1m52OueiXH9uOLvxNCzS-KCuaCgYKAeoSARQSFQHGX2Mip8rjAZxdiVOuJyKJwnDBlg0211",
+		"expires_in": 3599,
+		"refresh_token": "1//0gKX4QA7eUZ7ZCgYIARAAGBASNwF-L9Ir-i_JeeSaMSo0sqwkCrjdpHA3DIIcILKDkhNv8SZiQJkvJ3wD5l0hzrddkjFOQ6mGeow",
+		"scope": "https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/cloudplatformprojects.readonly https://www.googleapis.com/auth/firebase openid https://www.googleapis.com/auth/cloud-platform",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjMwMzViYjg2ZDk5ZjIyZTYxMzQ2N2E2NjgwODI1ZWViMGQ4MTM5YTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTExMTAxNzY2NzUxNzE1MjkwNTk1IiwiZW1haWwiOiJtdmlsbGVuNjQ3QGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJhdF9oYXNoIjoicEVZNHlJcmtWQWd0RmpLQUwwT0tqdyIsImlhdCI6MTc4MTk3NzEyNCwiZXhwIjoxNzgxOTgwNzI0fQ.v5gSQ353J2OyCFrF8_Kf7o-F0-uT6p-kU4goUhiwZD-brgPJiJ2pANDXQnkbKS2_9YY878CcgOEYfQazPOQ8cK4ZfgCh_4HpxlBICJ02jYvvrQg1nrHuQw9aNRJrkWmHo1qDwlfwFFK1u24RlVJtSx9bt4G3HGbIYu-8p9E8LXdf9SvujJDXS10CSb2eoBk8pigsNYvQMsAuzt5FEBEwVkRehNkc3MGgMV3OvIRlq2oI0M0_y7q520VpUZs2ME4Ns_MSaFVYkgtGaX72_jK15QYCyltL7lJx5KPm2ZC22PnIRs0P3nxtKap50X-T0ujGWTqTMil6YRQ1OF578AMbkA"
+	},
+	"activeProjects": {
+		"/data/data/com.termux/files/home/tnet-api": "dukani-6cfd7"
+	},
+	"apiEnablementCache": {
+		"dukani-6cfd7": {
+			"runtimeconfig.googleapis.com": true,
+			"cloudfunctions.googleapis.com": true,
+			"cloudresourcemanager.googleapis.com": true
+		}
+	},
+	"emulator-analytics-clientId": "97c783a2-87f4-459f-8a79-e710d68cea1b",
+	"adminsdkconfig": {
+		"dukani-6cfd7": {
+			"projectId": "dukani-6cfd7",
+			"storageBucket": "dukani-6cfd7.firebasestorage.app"
+		}
+	},
+	"lastError": 1781979762345
+}
